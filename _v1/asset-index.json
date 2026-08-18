@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0.0",
+  "asset_size_bytes": 482641,
+  "asset_count": 1,
+  "file_count": 1,
+  "pages": [
+    {
+      "url": "_v1/assets-00000.json",
+      "hash": "SHA256:0f55025c500a5958e073234f6cb763bd7ba6466d66c64ae3cc78d4cb14f00a90"
+    }
+  ],
+  "catalogs": [
+    {
+      "path": "PLEK  Library",
+      "uuids": [
+        "7ba34146-f539-403e-9ab1-4c02702e06cc"
+      ],
+      "simple_name": "PLEK  Library"
+    },
+    {
+      "path": "PLEK  Library/PLEK Tools",
+      "uuids": [
+        "b8838ce0-de67-417f-afb8-3a2a39a42ff2"
+      ],
+      "simple_name": "PLEK  Library-PLEK Tools"
+    }
+  ]
+}

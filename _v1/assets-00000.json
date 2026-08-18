@@ -1,0 +1,44 @@
+{
+  "asset_count": 1,
+  "file_count": 1,
+  "assets": [
+    {
+      "name": "Texturizer",
+      "id_type": "NODETREE",
+      "files": [
+        "Biblioteca PLEK.blend"
+      ],
+      "bl_versions": {
+        "min": "5.2"
+      },
+      "thumbnail": {
+        "url": "Biblioteca%20PLEK_thumbnails/Nodetree/texturizer.webp",
+        "hash": "SHA256:05d786390ffaf22ebb8ab26041261eca59698ce2e50ee148ad5b2d2fbba0ebe5"
+      },
+      "meta": {
+        "catalog_id": "b8838ce0-de67-417f-afb8-3a2a39a42ff2",
+        "properties": [
+          {
+            "name": "type",
+            "type": "IDP_INT",
+            "value": 3
+          },
+          {
+            "name": "geometry_node_asset_traits_flag",
+            "type": "IDP_INT",
+            "value": 64
+          }
+        ]
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "Biblioteca PLEK.blend",
+      "size_in_bytes": 482641,
+      "hash": "SHA256:55f2c69940fbab4e6f317de838a7208460f47795d5888356a20d52171a550258",
+      "blender_version": "5.2.44",
+      "url": "Biblioteca%20PLEK.blend"
+    }
+  ]
+}

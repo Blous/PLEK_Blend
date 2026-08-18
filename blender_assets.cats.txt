@@ -1,0 +1,10 @@
+# This is an Asset Catalog Definition file for Blender.
+#
+# Empty lines and lines starting with `#` will be ignored.
+# The first non-ignored line should be the version indicator.
+# Other lines are of the format "UUID:catalog/path/for/assets:simple catalog name"
+
+VERSION 1
+
+7ba34146-f539-403e-9ab1-4c02702e06cc:PLEK  Library:PLEK  Library
+b8838ce0-de67-417f-afb8-3a2a39a42ff2:PLEK  Library/PLEK Tools:PLEK  Library-PLEK Tools
